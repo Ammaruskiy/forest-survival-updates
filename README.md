@@ -13,3 +13,6 @@ downloads **only the files that changed** — not the whole game.
 
 Code/engine changes still ship as a new APK; content/config updates are
 delivered from here as small delta downloads.
+- `content/launcher-music.mp3.b64` — launcher soundtrack (content v3),
+  base64-encoded MP3; the game decodes it after download and loops it
+  in the main menu. WILDSHROUD v0.2.3+ required for playback.
