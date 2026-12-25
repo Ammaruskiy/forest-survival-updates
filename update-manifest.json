@@ -1,6 +1,6 @@
 {
- "contentVersion": 12,
- "notes": "تحديث المحتوى ١٢: حياة برية — ذئاب وخنازير برية وسناجب، حزمة wildlife جديدة فقط.",
+ "contentVersion": 13,
+ "notes": "تحديث المحتوى ١٣: حياة برية — ذئاب وخنازير برية وسناجب بخامات مصححة، حزمة wildlife فقط.",
  "files": [
   {
    "path": "game-config.json",
@@ -178,20 +178,20 @@
   },
   {
    "path": "packs/pack-wildlife.bundle.b64.part000",
-   "sha256": "b5e54f4f639f656b8debab2fe828bef196b79bdc1a64020851479b1b15b83aba",
+   "sha256": "87c9a7449a817042a66d7337c95a1972f55fff8b7f2f38874974ec3bdc53d524",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part000"
   },
   {
    "path": "packs/pack-wildlife.bundle.b64.part001",
-   "sha256": "bf7b6dd0e2aa3510cd3c43fec109ab21680a85719419ee0e5ae9feceb4834e4e",
+   "sha256": "5ed09a01a2f32a58147d3571e51d57d5a5da9c644423240f75921aacdfd49520",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part001"
   },
   {
    "path": "packs/pack-wildlife.bundle.b64.part002",
-   "sha256": "1abad9bcce83d4d2f57eb8a88bc0f4aa6912b95b59a82ad6c628dd8bea1ab12a",
-   "size": 781620,
+   "sha256": "85a6abb6316d605cdddcacf6eba75ea04dcf8649d94d8cdb3e1f9f658836cd5e",
+   "size": 730492,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part002"
   }
  ],
@@ -223,8 +223,8 @@
   },
   {
    "name": "pack-wildlife",
-   "sha256": "982160bd1666de5c23c86917c49a8c77eed629be479b039e42e0e9a92452fe9a",
-   "size": 6877669
+   "sha256": "9dfa61a8c64790bfb71673f288ac3d17ee71be695515c7643fd9a7fb626cfea8",
+   "size": 6839324
   }
  ]
 }
