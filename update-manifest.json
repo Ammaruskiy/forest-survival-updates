@@ -142,38 +142,38 @@
   },
   {
    "path": "packs/pack-props.bundle.b64.part000",
-   "sha256": "0cbe6115c2ff778c099ffdf8b84b3926e69f2962181bfc5f4da539446d8c5a7e",
+   "sha256": "fa12e074a15f62b20547255e45552ba3a34633676b2836524db3469c3bb87fcd",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part000"
   },
   {
    "path": "packs/pack-props.bundle.b64.part001",
-   "sha256": "7108462ef6c1cc33badca556d40ad6d10647973156cf9b7e9fff36eb92660f67",
+   "sha256": "4338ea2eaee8cebdcb405ed72d46823ccf13093bce34ae0ad2d0fe64ee29f620",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part001"
   },
   {
    "path": "packs/pack-props.bundle.b64.part002",
-   "sha256": "fae55b05c0d94969e31bc7ef5f79fcb40441e0969bf92710bec39f35d1d06157",
+   "sha256": "327cd89d55fa74fcade147868f1911256f6123ae2896a959871650d7283f9c20",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part002"
   },
   {
    "path": "packs/pack-props.bundle.b64.part003",
-   "sha256": "7682c9e0a1be75a37b5a66250daa228ee66084703bad96c6a5059ad505217b61",
+   "sha256": "e285d7352494e1a3502660895ac2f7ce4a6a56e104a52913c6a26758a7f96058",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part003"
   },
   {
    "path": "packs/pack-props.bundle.b64.part004",
-   "sha256": "97b5d317c6915c3663af100f9986d0115abe7e0c3b65c2b8bb359b9002fb948b",
+   "sha256": "41337555fa04e91492df3604074ad69c9475ccd6c21f326344ba6cc28393d135",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part004"
   },
   {
    "path": "packs/pack-props.bundle.b64.part005",
-   "sha256": "85af36bc31ecc62c4a987dd17988cfcfe0e7a678a431ccf22fa5f643f8c45103",
-   "size": 1570780,
+   "sha256": "1b7e5a363e8dfdabecc59aefc5e2ba5a06f809a22bc5b726cdc1cf1fc05cbf96",
+   "size": 2840116,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part005"
   }
  ],
@@ -190,8 +190,8 @@
   },
   {
    "name": "pack-props",
-   "sha256": "2adb701bfd9d3831722cd97b84c2fd5e4520f1779fd4c0473bfda3318a87d6e7",
-   "size": 16906724
+   "sha256": "84437b90fb3d0bbcd1f97de5729857f94f821c12157d51f79ee6078401cf21a0",
+   "size": 17858726
   },
   {
    "name": "pack-terrain",
