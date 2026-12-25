@@ -1,6 +1,6 @@
 {
- "contentVersion": 10,
- "notes": "تحديث المحتوى ١٠: حزم محتوى قابلة للتنزيل — APK أصغر وتحديثات جزئية.",
+ "contentVersion": 11,
+ "notes": "تحديث المحتوى ١١: مستوطنة شمالية شرقية مهجورة — حزمة props محدثة فقط.",
  "files": [
   {
    "path": "game-config.json",
@@ -61,12 +61,6 @@
    "sha256": "d14ebd4bb39a047a72ef38b7d6fef4ece70026c3118f5a7101fdf4196c76e50a",
    "size": 3234724,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part006"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part000",
-   "sha256": "3cf240d61e619bdd163cc6d81589b39ab18884f5566fbc18ee4da2255cde20dc",
-   "size": 2168312,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part000"
   },
   {
    "path": "packs/pack-terrain.bundle.b64.part000",
@@ -145,6 +139,42 @@
    "sha256": "abdaf455a55b208c17b6efa5f1d60bd4d975156bce54f1f893a5f539f0523728",
    "size": 1710852,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part008"
+  },
+  {
+   "path": "packs/pack-props.bundle.b64.part000",
+   "sha256": "0cbe6115c2ff778c099ffdf8b84b3926e69f2962181bfc5f4da539446d8c5a7e",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part000"
+  },
+  {
+   "path": "packs/pack-props.bundle.b64.part001",
+   "sha256": "7108462ef6c1cc33badca556d40ad6d10647973156cf9b7e9fff36eb92660f67",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part001"
+  },
+  {
+   "path": "packs/pack-props.bundle.b64.part002",
+   "sha256": "fae55b05c0d94969e31bc7ef5f79fcb40441e0969bf92710bec39f35d1d06157",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part002"
+  },
+  {
+   "path": "packs/pack-props.bundle.b64.part003",
+   "sha256": "7682c9e0a1be75a37b5a66250daa228ee66084703bad96c6a5059ad505217b61",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part003"
+  },
+  {
+   "path": "packs/pack-props.bundle.b64.part004",
+   "sha256": "97b5d317c6915c3663af100f9986d0115abe7e0c3b65c2b8bb359b9002fb948b",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part004"
+  },
+  {
+   "path": "packs/pack-props.bundle.b64.part005",
+   "sha256": "85af36bc31ecc62c4a987dd17988cfcfe0e7a678a431ccf22fa5f643f8c45103",
+   "size": 1570780,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part005"
   }
  ],
  "packs": [
@@ -160,8 +190,8 @@
   },
   {
    "name": "pack-props",
-   "sha256": "e4c9719782ed0888b73bd1697305ee6a894204740c24924ab602789a9d0da172",
-   "size": 1626232
+   "sha256": "2adb701bfd9d3831722cd97b84c2fd5e4520f1779fd4c0473bfda3318a87d6e7",
+   "size": 16906724
   },
   {
    "name": "pack-terrain",
