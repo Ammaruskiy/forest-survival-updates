@@ -1,6 +1,6 @@
 {
- "contentVersion": 11,
- "notes": "تحديث المحتوى ١١: مستوطنة شمالية شرقية مهجورة — حزمة props محدثة فقط.",
+ "contentVersion": 12,
+ "notes": "تحديث المحتوى ١٢: حياة برية — ذئاب وخنازير برية وسناجب، حزمة wildlife جديدة فقط.",
  "files": [
   {
    "path": "game-config.json",
@@ -175,6 +175,24 @@
    "sha256": "1b7e5a363e8dfdabecc59aefc5e2ba5a06f809a22bc5b726cdc1cf1fc05cbf96",
    "size": 2840116,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part005"
+  },
+  {
+   "path": "packs/pack-wildlife.bundle.b64.part000",
+   "sha256": "b5e54f4f639f656b8debab2fe828bef196b79bdc1a64020851479b1b15b83aba",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part000"
+  },
+  {
+   "path": "packs/pack-wildlife.bundle.b64.part001",
+   "sha256": "bf7b6dd0e2aa3510cd3c43fec109ab21680a85719419ee0e5ae9feceb4834e4e",
+   "size": 4194304,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part001"
+  },
+  {
+   "path": "packs/pack-wildlife.bundle.b64.part002",
+   "sha256": "1abad9bcce83d4d2f57eb8a88bc0f4aa6912b95b59a82ad6c628dd8bea1ab12a",
+   "size": 781620,
+   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part002"
   }
  ],
  "packs": [
@@ -202,6 +220,11 @@
    "name": "pack-trees",
    "sha256": "80848121756690fab6afd0a7fe04a60b4d9f71f718f3d08d852bc460cc370095",
    "size": 26448961
+  },
+  {
+   "name": "pack-wildlife",
+   "sha256": "982160bd1666de5c23c86917c49a8c77eed629be479b039e42e0e9a92452fe9a",
+   "size": 6877669
   }
  ]
 }
