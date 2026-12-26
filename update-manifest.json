@@ -1,6 +1,6 @@
 {
- "contentVersion": 22,
- "notes": "تحديث المحتوى ٢٢: كوخ ومخيم ومخزن ونقطة مراقبة مهجورة قابلة للاستكشاف.",
+ "contentVersion": 23,
+ "notes": "تحديث المحتوى ٢٣: يد واقعية تمسك الأدوات بحجم وقبضة صحيحين.",
  "files": [
   {
    "path": "game-config.json",
@@ -70,44 +70,44 @@
   },
   {
    "path": "packs/pack-props.bundle.b64.part000",
-   "sha256": "daf5cd10d22fd8a8a60f373a9f35714efddac9b50974c3c70efab68dc3f972e6",
+   "sha256": "1538d7c9309f43f9aa1d9d2a63bd0211b2da35ecf73196e2e80db4db0a0f9db2",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part000"
   },
   {
    "path": "packs/pack-props.bundle.b64.part001",
-   "sha256": "37370020f6f70e61394887d24cddbc99aeacb80ac749b60165d656c31790547e",
+   "sha256": "a2ce3e0279db0ad827bfa92d0ac34caf5cc30013e06ec271d796889061964eb3",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part001"
   },
   {
    "path": "packs/pack-props.bundle.b64.part002",
-   "sha256": "6fa322e11989db4936c7380ab57e643d5052dc666e03bf164d4e5942ab32995c",
+   "sha256": "9f50edde637871efe99c19b8de77a171b720dba0e6185f741c8bea883ade08ed",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part002"
   },
   {
    "path": "packs/pack-props.bundle.b64.part003",
-   "sha256": "2955b616981beddb0139f661357c44a4ee9fb6ff70d27d792457744291af5663",
+   "sha256": "45c748462c0718a21bffdf7d70598a8aeb4848739a5f47c1ea546e9692c8f89f",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part003"
   },
   {
    "path": "packs/pack-props.bundle.b64.part004",
-   "sha256": "9d9e9c356ad2b5d80d5bd35043f55614b98d05024f1a6a435e1e9fd76fdf1995",
+   "sha256": "a89f4158abd811babb79f4176c2dc710bb2d2b0886e94e5921afae6067fd2384",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part004"
   },
   {
    "path": "packs/pack-props.bundle.b64.part005",
-   "sha256": "303ed8d44fabac7fd3e85983d13af78533a252fc2c26f215ee886ff585c1f349",
+   "sha256": "4e735eeb76d73a289b549450747efb00f6aaf40a45bd31c3f66ac7aabe726a8c",
    "size": 4194304,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part005"
   },
   {
    "path": "packs/pack-props.bundle.b64.part006",
-   "sha256": "08a5b05a9f9ad02bd49cd06d950dbd6f60876fc7f8899dd2a57dced4f374ee76",
-   "size": 2547880,
+   "sha256": "9e26390308412ed6fb42702b66a0bfc9cd6058e0211974d37db38946d1c40798",
+   "size": 3371120,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part006"
   },
   {
@@ -207,8 +207,8 @@
   },
   {
    "name": "pack-props",
-   "sha256": "2e1fb1dbf7a02f57dcbbd17dc140d84d3dec90893b9d237a7e97731744faa848",
-   "size": 20785278
+   "sha256": "4b814027f631d9fdcbfba03c14416c06bab59f8bf1d8520bfd249abf0708ad45",
+   "size": 21402706
   },
   {
    "name": "pack-terrain",
