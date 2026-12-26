@@ -1,11 +1,11 @@
 {
- "contentVersion": 16,
- "notes": "تحديث المحتوى ١٦: طاولة عمل للتصنيع في المستوطنة — حزمة props فقط.",
+ "contentVersion": 17,
+ "notes": "تحديث المحتوى ١٧: طقس ديناميكي وتوازن احتياجات البقاء.",
  "files": [
   {
    "path": "game-config.json",
-   "sha256": "1a5e79930420c35ae8eef4ff64b913c00711e86a99af9b9ecd133def613e0c3d",
-   "size": 460,
+   "sha256": "7f11666377b1567148744e0f7d071f47922f6edc8202f8d7ce5943d7653cf38c",
+   "size": 517,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/game-config.json"
   },
   {
