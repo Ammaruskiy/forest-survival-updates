@@ -1,6 +1,6 @@
 {
- "contentVersion": 17,
- "notes": "تحديث المحتوى ١٧: طقس ديناميكي وتوازن احتياجات البقاء.",
+ "contentVersion": 18,
+ "notes": "تحديث المحتوى ١٨: أصوات خطوات واقعية لكل الأسطح.",
  "files": [
   {
    "path": "game-config.json",
@@ -52,8 +52,8 @@
   },
   {
    "path": "packs/pack-audio.bundle.b64.part000",
-   "sha256": "b84d8a6155b27b4aeb32bac6a4abb1ca4ea14a6fd4d178871a23c0a0da07530a",
-   "size": 590088,
+   "sha256": "86859fc8972fa255af2c8ef207de81a80397e7d3c3e3f22f359f7009d9541873",
+   "size": 907416,
    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-audio.bundle.b64.part000"
   },
   {
@@ -198,8 +198,8 @@
  "packs": [
   {
    "name": "pack-audio",
-   "sha256": "15e24a1d53f67ce6d166596fa6c52a1813b9d1d3b5ec946fa789ac2c58b00d34",
-   "size": 442564
+   "sha256": "48e64e213af6927458e9b7e64911dc5bf2028ffa602425a28ad0bae5ffce0a04",
+   "size": 680560
   },
   {
    "name": "pack-birdlife",
