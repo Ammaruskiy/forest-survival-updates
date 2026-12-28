@@ -1,292 +1,292 @@
 {
- "contentVersion": 25,
- "notes": "تحديث المحتوى ٢٥: كهف قابل للاستكشاف وخامات حديد ونحاس ومعدن.",
- "files": [
-  {
-   "path": "game-config.json",
-   "sha256": "7f11666377b1567148744e0f7d071f47922f6edc8202f8d7ce5943d7653cf38c",
-   "size": 517,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/game-config.json"
-  },
-  {
-   "path": "launcher-music.mp3.b64",
-   "sha256": "e48a6884a45cd7ed667aa4aae1f6aa1d190d8e4eb19db4e71ae4f58bf431a3f1",
-   "size": 1665372,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/launcher-music.mp3.b64"
-  },
-  {
-   "path": "packs/pack-audio.bundle.b64.part000",
-   "sha256": "445d8b0427ccaea835fbdc358a63b6734b0e5f5a7197e175338f02e6c91b6755",
-   "size": 2068316,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-audio.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-birdlife.bundle.b64.part000",
-   "sha256": "81f4cfd8e7613da022c48a4bb796c83229d1d9c29b7858ffd04380df4a6d496e",
-   "size": 1578484,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-birdlife.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part000",
-   "sha256": "44a25f1bbc59e52e17e0c3b65580933e066436e39a7af92f6bf7de5105a7e042",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part001",
-   "sha256": "d2b65083affab9e1b57160957ae5a90e228802a92ece59b6ca11617503d63e2b",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part001"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part002",
-   "sha256": "421d18daa467732e3745443dd1e48f6b916299e842fb12333c5ec19f6bb09325",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part002"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part003",
-   "sha256": "82dbc2fff38f7f0bee47ac282663d9aeb0dc4bb03c03e8b0a685b14516acdb6b",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part003"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part004",
-   "sha256": "5fe03452e7918f89ee26be070bddda967e38b95e23a47e80449fbd933237d44b",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part004"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part005",
-   "sha256": "b6ef07c048b2c5e0efb2c9f72041f7e58f1878f7175c3bbb7001362a5423421c",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part005"
-  },
-  {
-   "path": "packs/pack-nature.bundle.b64.part006",
-   "sha256": "d14ebd4bb39a047a72ef38b7d6fef4ece70026c3118f5a7101fdf4196c76e50a",
-   "size": 3234724,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part006"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part000",
-   "sha256": "02fe3c1e0566527ceff0060c2293d0500b2a4b3335c540806ca7509b8d0bd2ef",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part001",
-   "sha256": "208816eea4c0265380e597ace2b0b741c93fcc1dfcd1416d413e156addef8768",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part001"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part002",
-   "sha256": "c875344a4b701a988928fd9501694406f11db4b1bfa45ca9f6fc929b7d97fdfe",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part002"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part003",
-   "sha256": "16bb9b90c322c1f188c16eb77b3a65be3102ac4e85edb026ec705c6013fa98f6",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part003"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part004",
-   "sha256": "2a2a311b1949d9183725af6473cf2e03c211d495ccdf4b5aee07b57933fcff56",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part004"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part005",
-   "sha256": "3ac71a6ec760fc2383c4f8af210dfca128c9e5613e78e792d1dc52636b77954f",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part005"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part006",
-   "sha256": "7a82bed37c67fcf34728bf6d3f48e8bc88bc2ec1e2350ea55bfb683a6dbf728d",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part006"
-  },
-  {
-   "path": "packs/pack-props.bundle.b64.part007",
-   "sha256": "a45406b1ffc65927e6f627a04956a640639030d8174f3e4e2c6a229e67561d82",
-   "size": 3261268,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part007"
-  },
-  {
-   "path": "packs/pack-terrain.bundle.b64.part000",
-   "sha256": "315de7a951d70803deaefe3650955e7f017c5376e7568e0ccdcaf7dcdbecd0ba",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-terrain.bundle.b64.part001",
-   "sha256": "84cfb461b6cf8c8b8b2dc40d0e9729803b57728ce66cdf1a2f62e1e92747bb73",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part001"
-  },
-  {
-   "path": "packs/pack-terrain.bundle.b64.part002",
-   "sha256": "1d65c80e2b357c4dd141b931e2c4538fd07f1996469c8f129f0e051555eb3484",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part002"
-  },
-  {
-   "path": "packs/pack-terrain.bundle.b64.part003",
-   "sha256": "853edbde79ddff668e27092f69212cf5c8c01df169ac0282dc4aa71749c696ee",
-   "size": 1401848,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part003"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part000",
-   "sha256": "26860d0910be30bf175f33988bebda40ee86b3b1a985f7c768c170acef83c576",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part001",
-   "sha256": "4e11db2d7ddee4100b99606b5b05de644a68ad14487174e2cda4ec9ad18d91de",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part001"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part002",
-   "sha256": "87a0934354cd68cdaf23e315a28adf46ff14aae752c5d5e95caad6f49c247959",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part002"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part003",
-   "sha256": "189f5bb80a07de26b3a8544dfac23e629db124b816069f0148fc3ddb6e227c4f",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part003"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part004",
-   "sha256": "e3cfe652686a9de4583407369cb0ad5e5d62874f1408a42255abd25eba4899da",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part004"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part005",
-   "sha256": "49b470ed9c632f18db92e912327e51abebcad468b24e6786439618009e1da757",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part005"
-  },
-  {
-   "path": "packs/pack-trees.bundle.b64.part006",
-   "sha256": "0c2f1e288d99c6956617f6c0a0dffa4887cd22bf7f211bf72df65e60b639d990",
-   "size": 4116372,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part006"
-  },
-  {
-   "path": "packs/pack-wildlife.bundle.b64.part000",
-   "sha256": "aaf41d41d633a82a8149e25c5576030d30254b03d261fbaa4a34dc6f78cb7868",
-   "size": 4194304,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part000"
-  },
-  {
-   "path": "packs/pack-wildlife.bundle.b64.part001",
-   "sha256": "2b0837e348649fcbb7a7d4a0765792e2033f1d398436036eeb32f96d04f5c29c",
-   "size": 3540880,
-   "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part001"
+  "contentVersion": 25,
+  "notes": "تحديث المحتوى ٢٥: كهف قابل للاستكشاف وخامات حديد ونحاس ومعدن.",
+  "files": [
+    {
+      "path": "game-config.json",
+      "sha256": "7f11666377b1567148744e0f7d071f47922f6edc8202f8d7ce5943d7653cf38c",
+      "size": 517,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/game-config.json"
+    },
+    {
+      "path": "launcher-music.mp3.b64",
+      "sha256": "e48a6884a45cd7ed667aa4aae1f6aa1d190d8e4eb19db4e71ae4f58bf431a3f1",
+      "size": 1665372,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/launcher-music.mp3.b64"
+    },
+    {
+      "path": "packs/pack-audio.bundle.b64.part000",
+      "sha256": "445d8b0427ccaea835fbdc358a63b6734b0e5f5a7197e175338f02e6c91b6755",
+      "size": 2068316,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-audio.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-birdlife.bundle.b64.part000",
+      "sha256": "81f4cfd8e7613da022c48a4bb796c83229d1d9c29b7858ffd04380df4a6d496e",
+      "size": 1578484,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-birdlife.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part000",
+      "sha256": "44a25f1bbc59e52e17e0c3b65580933e066436e39a7af92f6bf7de5105a7e042",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part001",
+      "sha256": "d2b65083affab9e1b57160957ae5a90e228802a92ece59b6ca11617503d63e2b",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part001"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part002",
+      "sha256": "421d18daa467732e3745443dd1e48f6b916299e842fb12333c5ec19f6bb09325",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part002"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part003",
+      "sha256": "82dbc2fff38f7f0bee47ac282663d9aeb0dc4bb03c03e8b0a685b14516acdb6b",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part003"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part004",
+      "sha256": "5fe03452e7918f89ee26be070bddda967e38b95e23a47e80449fbd933237d44b",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part004"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part005",
+      "sha256": "b6ef07c048b2c5e0efb2c9f72041f7e58f1878f7175c3bbb7001362a5423421c",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part005"
+    },
+    {
+      "path": "packs/pack-nature.bundle.b64.part006",
+      "sha256": "d14ebd4bb39a047a72ef38b7d6fef4ece70026c3118f5a7101fdf4196c76e50a",
+      "size": 3234724,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-nature.bundle.b64.part006"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part000",
+      "sha256": "02fe3c1e0566527ceff0060c2293d0500b2a4b3335c540806ca7509b8d0bd2ef",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part001",
+      "sha256": "208816eea4c0265380e597ace2b0b741c93fcc1dfcd1416d413e156addef8768",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part001"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part002",
+      "sha256": "c875344a4b701a988928fd9501694406f11db4b1bfa45ca9f6fc929b7d97fdfe",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part002"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part003",
+      "sha256": "16bb9b90c322c1f188c16eb77b3a65be3102ac4e85edb026ec705c6013fa98f6",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part003"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part004",
+      "sha256": "2a2a311b1949d9183725af6473cf2e03c211d495ccdf4b5aee07b57933fcff56",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part004"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part005",
+      "sha256": "3ac71a6ec760fc2383c4f8af210dfca128c9e5613e78e792d1dc52636b77954f",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part005"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part006",
+      "sha256": "7a82bed37c67fcf34728bf6d3f48e8bc88bc2ec1e2350ea55bfb683a6dbf728d",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part006"
+    },
+    {
+      "path": "packs/pack-props.bundle.b64.part007",
+      "sha256": "a45406b1ffc65927e6f627a04956a640639030d8174f3e4e2c6a229e67561d82",
+      "size": 3261268,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-props.bundle.b64.part007"
+    },
+    {
+      "path": "packs/pack-terrain.bundle.b64.part000",
+      "sha256": "315de7a951d70803deaefe3650955e7f017c5376e7568e0ccdcaf7dcdbecd0ba",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-terrain.bundle.b64.part001",
+      "sha256": "84cfb461b6cf8c8b8b2dc40d0e9729803b57728ce66cdf1a2f62e1e92747bb73",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part001"
+    },
+    {
+      "path": "packs/pack-terrain.bundle.b64.part002",
+      "sha256": "1d65c80e2b357c4dd141b931e2c4538fd07f1996469c8f129f0e051555eb3484",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part002"
+    },
+    {
+      "path": "packs/pack-terrain.bundle.b64.part003",
+      "sha256": "853edbde79ddff668e27092f69212cf5c8c01df169ac0282dc4aa71749c696ee",
+      "size": 1401848,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-terrain.bundle.b64.part003"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part000",
+      "sha256": "26860d0910be30bf175f33988bebda40ee86b3b1a985f7c768c170acef83c576",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part001",
+      "sha256": "4e11db2d7ddee4100b99606b5b05de644a68ad14487174e2cda4ec9ad18d91de",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part001"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part002",
+      "sha256": "87a0934354cd68cdaf23e315a28adf46ff14aae752c5d5e95caad6f49c247959",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part002"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part003",
+      "sha256": "189f5bb80a07de26b3a8544dfac23e629db124b816069f0148fc3ddb6e227c4f",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part003"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part004",
+      "sha256": "e3cfe652686a9de4583407369cb0ad5e5d62874f1408a42255abd25eba4899da",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part004"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part005",
+      "sha256": "49b470ed9c632f18db92e912327e51abebcad468b24e6786439618009e1da757",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part005"
+    },
+    {
+      "path": "packs/pack-trees.bundle.b64.part006",
+      "sha256": "0c2f1e288d99c6956617f6c0a0dffa4887cd22bf7f211bf72df65e60b639d990",
+      "size": 4116372,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-trees.bundle.b64.part006"
+    },
+    {
+      "path": "packs/pack-wildlife.bundle.b64.part000",
+      "sha256": "aaf41d41d633a82a8149e25c5576030d30254b03d261fbaa4a34dc6f78cb7868",
+      "size": 4194304,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part000"
+    },
+    {
+      "path": "packs/pack-wildlife.bundle.b64.part001",
+      "sha256": "2b0837e348649fcbb7a7d4a0765792e2033f1d398436036eeb32f96d04f5c29c",
+      "size": 3540880,
+      "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/packs/pack-wildlife.bundle.b64.part001"
+    }
+  ],
+  "packs": [
+    {
+      "name": "pack-audio",
+      "sha256": "ce4249fca8f70bc0c34ac10ad1754e6eed919ced62cdda11032873c25d089bec",
+      "size": 1551236
+    },
+    {
+      "name": "pack-birdlife",
+      "sha256": "a19b6848cd6348252b47acc595e5c1670e8ccfff5e710fd12f5aa2e000c13ecc",
+      "size": 1183863
+    },
+    {
+      "name": "pack-nature",
+      "sha256": "b31cc5a979b25ca19c54c85465e362aeaa413507be5d1528da432b81aa4c083c",
+      "size": 21300411
+    },
+    {
+      "name": "pack-props",
+      "sha256": "ee1830f58c1276ad6875659a557a7d9b00128c6b76477a5d15064a976e6ab9e5",
+      "size": 24466047
+    },
+    {
+      "name": "pack-terrain",
+      "sha256": "6031348da0c0cf53c390f48db82b4edad9e510a726cd04e752fe70abae260403",
+      "size": 10488570
+    },
+    {
+      "name": "pack-trees",
+      "sha256": "94a95dd443b365807ecb2cf2e69d12d9d4794da7bfaf0538d9daf2bdd083725a",
+      "size": 21961647
+    },
+    {
+      "name": "pack-wildlife",
+      "sha256": "20d013c6fb9e7ff502c38bfc4800e95ce5bf9c9da5d8c7f465ecc3596b09a3d9",
+      "size": 5801387
+    }
+  ],
+  "apkDelta": {
+    "fromVersionCode": 115,
+    "toVersionCode": 116,
+    "toVersionName": "0.10.44",
+    "fromSha256": "e1def7ae0b990e26425c8a201067237ed4747a07ab166057d6c8474dd3833d1d",
+    "toSha256": "08f74f4800e3a8747969b9c6dfc728b111025029d172a24f645653573db21447",
+    "toSize": 103892368,
+    "patchUrl": "",
+    "patchParts": [
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part000",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part001",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part002",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part003",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part004",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part005",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part006",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part007",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part008",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part009",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part010",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part011",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0143-to-v0144.wsd1.b64.part012"
+    ],
+    "patchPartSha256": [
+      "88e92b9a9ac9c8e771c4dd1ee94308d935e2d01f0166a9bfdc3f44e8093426cb",
+      "c24db9afd5bca5b36c644b8811e924b4d3ca6249f73634991f3b08093d93bd37",
+      "f76dbcdd8e5c04f2b02f7472eeaa601e75e389846a324268f2b1d40bb47cb283",
+      "4a6523b664f29d6189cf67ffe4b485a0000a28db50cc3fc9d6390ea64dffa0bf",
+      "6c9b412d52463ecff13565978244246220b6f980afd2a5ee3c141e9436778190",
+      "abdc2a7ef5272a9265887d7da627eee3f649481c2d5d58fda19538c233c401f6",
+      "ea25f2672899095009b91b0ced6dff564f2a1afcf80ea8cd9233602f5ff524ac",
+      "1bef3beb1ed3bf36e1cfc9df6f08d024fed2d5ddd23feb1038a42d4f063ea17c",
+      "ed3afba61be79235008c404247145ecff07957951c9048ff1e2c8052c831e84a",
+      "a73fbe5e5025eef5616dad6c25e5926a3e9dd22a6d395cc67b682761e43f1471",
+      "4d985724e64855645f88092d699d2a97de0350ddf5cf542a51960415eaf3b8d1",
+      "24d1909d953e59be3837828c0e845f261ee63cc55f25f569844b01d62c6e9734",
+      "5ad8d5f97b6b2bc6121b8835e267d15c4a4fab1661f028f33891240a5038ef29"
+    ],
+    "patchPartSizes": [
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      1048575,
+      843976
+    ],
+    "patchSha256": "6a4f17edd44d1adfb71fbfe59de130287677f9135edefd1cbd83fd039b1abca5",
+    "patchSize": 10070155,
+    "fullUrl": "https://github.com/Ammaruskiy/forest-survival-updates"
   }
- ],
- "packs": [
-  {
-   "name": "pack-audio",
-   "sha256": "ce4249fca8f70bc0c34ac10ad1754e6eed919ced62cdda11032873c25d089bec",
-   "size": 1551236
-  },
-  {
-   "name": "pack-birdlife",
-   "sha256": "a19b6848cd6348252b47acc595e5c1670e8ccfff5e710fd12f5aa2e000c13ecc",
-   "size": 1183863
-  },
-  {
-   "name": "pack-nature",
-   "sha256": "b31cc5a979b25ca19c54c85465e362aeaa413507be5d1528da432b81aa4c083c",
-   "size": 21300411
-  },
-  {
-   "name": "pack-props",
-   "sha256": "ee1830f58c1276ad6875659a557a7d9b00128c6b76477a5d15064a976e6ab9e5",
-   "size": 24466047
-  },
-  {
-   "name": "pack-terrain",
-   "sha256": "6031348da0c0cf53c390f48db82b4edad9e510a726cd04e752fe70abae260403",
-   "size": 10488570
-  },
-  {
-   "name": "pack-trees",
-   "sha256": "94a95dd443b365807ecb2cf2e69d12d9d4794da7bfaf0538d9daf2bdd083725a",
-   "size": 21961647
-  },
-  {
-   "name": "pack-wildlife",
-   "sha256": "20d013c6fb9e7ff502c38bfc4800e95ce5bf9c9da5d8c7f465ecc3596b09a3d9",
-   "size": 5801387
-  }
- ],
- "apkDelta": {
-  "fromVersionCode": 114,
-  "toVersionCode": 115,
-  "toVersionName": "0.10.43",
-  "fromSha256": "399fbdbe4e2c865ad55be05ebd7e2e1c44d3c80066c709f1682ec1020649b084",
-  "toSha256": "e1def7ae0b990e26425c8a201067237ed4747a07ab166057d6c8474dd3833d1d",
-  "toSize": 103871888,
-  "patchUrl": "",
-  "patchParts": [
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part000",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part001",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part002",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part003",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part004",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part005",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part006",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part007",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part008",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part009",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part010",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part011",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0142-to-v0143.wsd1.b64.part012"
-  ],
-  "patchPartSha256": [
-   "20aff1c162c06139bdb8162404575788f9f8c15d9e1dbad09131fdee8a84811d",
-   "415a15bbeb32dc3e06bc07bbc35f1e9ce680478ff56d99d6019c9995bd7be94d",
-   "80426ddf6b377a626e6798df1a038f8193b5182f3cc9967e52fe319a72fde67b",
-   "af271811309f0200bfbe7cfb0429d941daaf7e1e136b10fa4e6c7e06c3607339",
-   "b0178fc0d3723c5dad67e9872c11bd1565f26117908bd3858ce83e62838c8950",
-   "dfecc3bdaa7c1e89881c61e64809ccb5c0530fa1c70908a1975c4661beca02b8",
-   "4c98c9b5cfeb998b2346156f1c12e20e8d8449ffbe637f57f15a45270048c7aa",
-   "0baa1ddbe72224385a738e0c8e4273fc1c618069d41eb3c5d2e5f9f176121ae5",
-   "fbf0afb942e6f2fd930cd1427a3354d4bbce10aef25c9c0183b25781744159cf",
-   "bbb1b13ef8d44d8196397aaba7c17e7757672ccc432777e3800471bbf7051235",
-   "d215c4f06becfe67fc4eec2ede37435357d466297c353d5fd13894bc88e9813f",
-   "a521f53b7c4f571de991c228ea368f0d9d7927bfdcc231f595a8d6ba4d644ab5",
-   "a838cdc6085980086875be64a8bd734f22a32ba3fe67aaad42de4786398b6de5"
-  ],
-  "patchPartSizes": [
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   1048575,
-   347164
-  ],
-  "patchSha256": "48f1ace184de4c8aca41ff3f127f58bf503b8ed59c3ec0f7c5a49bba3a8ed838",
-  "patchSize": 9697548,
-  "fullUrl": "https://github.com/Ammaruskiy/forest-survival-updates"
- }
 }
