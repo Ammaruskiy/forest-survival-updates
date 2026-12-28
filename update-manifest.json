@@ -233,27 +233,28 @@
   }
  ],
  "apkDelta": {
-  "fromVersionCode": 99,
-  "toVersionCode": 100,
-  "toVersionName": "0.10.28",
-  "fromSha256": "f1f60414f8ccad5871bbf5a83bdcc284a7b7a41857604239a99b9379a2b94924",
-  "toSha256": "d5f8bcd13769b24a9dc642236e7fe7e2a67ed310a00318a41b3164f37e350dab",
-  "toSize": 100727248,
+  "fromVersionCode": 100,
+  "toVersionCode": 101,
+  "toVersionName": "0.10.29",
+  "fromSha256": "d5f8bcd13769b24a9dc642236e7fe7e2a67ed310a00318a41b3164f37e350dab",
+  "toSha256": "35a79b1b27daeb42fcd2ca830e8cf4b88a3481df06623d9ef0dbe582181a9a1d",
+  "toSize": 100825552,
   "patchUrl": "",
   "patchParts": [
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part000",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part001",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part002",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part003",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part004",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part005",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part006",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part007",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part008",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0127-to-v0128.wsd1.b64.part009"
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part000",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part001",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part002",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part003",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part004",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part005",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part006",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part007",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part008",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part009",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0128-to-v0129.wsd1.b64.part010"
   ],
-  "patchSha256": "e4ff2988eca63a9ffd6fe6301138cbb8ad64addf50dae49a1b7588a7031fed2c",
-  "patchSize": 9554074,
+  "patchSha256": "e1986274697f1819b978613bb1a59c29c4faa601483e95a100c5befbde4eebf3",
+  "patchSize": 10965200,
   "fullUrl": "https://github.com/Ammaruskiy/forest-survival-updates"
  }
 }
