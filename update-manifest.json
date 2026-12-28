@@ -233,27 +233,30 @@
     }
   ],
   "apkDelta": {
-    "fromVersionCode": 94,
-    "toVersionCode": 95,
-    "toVersionName": "0.10.23",
-    "fromSha256": "e3ab4cdf44efdab8c803b5cf7e02d48d868eed8d54ccd8397fb2aff0d4c0bf54",
-    "toSha256": "8ca60a5c851e556aa4cf4194eb517f9f8e19662f17c2dcdcc5ec525bafb4a28d",
-    "toSize": 100383184,
+    "fromVersionCode": 95,
+    "toVersionCode": 96,
+    "toVersionName": "0.10.24",
+    "fromSha256": "8ca60a5c851e556aa4cf4194eb517f9f8e19662f17c2dcdcc5ec525bafb4a28d",
+    "toSha256": "d6783866c812bb58f3260b6534bdc0c34fe33b9cfde4c08214a37a13643f4914",
+    "toSize": 100452816,
     "patchUrl": "",
     "patchParts": [
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part000",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part001",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part002",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part003",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part004",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part005",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part006",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part007",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part008",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0122-to-v0123.wsd1.b64.part009"
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part000",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part001",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part002",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part003",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part004",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part005",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part006",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part007",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part008",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part009",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part010",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part011",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0123-to-v0124.wsd1.b64.part012"
     ],
-    "patchSha256": "8336cb8b46ad847f46f03813d6eec9368fe057f1ea17c6cb4ad24db6a2acde82",
-    "patchSize": 9613203,
+    "patchSha256": "dcef6f87137b4d45b518a38c511466ee4e3ad839a9f2d3ad5d9beaf5f3d8189e",
+    "patchSize": 12907115,
     "fullUrl": "https://github.com/Ammaruskiy/forest-survival-updates"
   }
 }
