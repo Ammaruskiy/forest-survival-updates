@@ -233,30 +233,27 @@
   }
  ],
  "apkDelta": {
-  "fromVersionCode": 97,
-  "toVersionCode": 98,
-  "toVersionName": "0.10.26",
-  "fromSha256": "d6125e736c2bd3cf76db90f7a96bb20d1d4021cc55e4238aed08445c98bab600",
-  "toSha256": "4847ff1f6df4aabe0cd2138840b996b5ba1726da6ba80af288431f0db82ae8cf",
-  "toSize": 100690384,
+  "fromVersionCode": 98,
+  "toVersionCode": 99,
+  "toVersionName": "0.10.27",
+  "fromSha256": "4847ff1f6df4aabe0cd2138840b996b5ba1726da6ba80af288431f0db82ae8cf",
+  "toSha256": "f1f60414f8ccad5871bbf5a83bdcc284a7b7a41857604239a99b9379a2b94924",
+  "toSize": 100706768,
   "patchUrl": "",
   "patchParts": [
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part000",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part001",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part002",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part003",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part004",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part005",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part006",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part007",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part008",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part009",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part010",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part011",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0125-to-v0126.wsd1.b64.part012"
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part000",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part001",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part002",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part003",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part004",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part005",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part006",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part007",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part008",
+   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0126-to-v0127.wsd1.b64.part009"
   ],
-  "patchSha256": "25f65ceb9fe354db8db93b0b60a5b5a3833330e6a2939de02974671c5f5d1e02",
-  "patchSize": 12693140,
+  "patchSha256": "76ae89a25df6cb478352139d94905acf4ab95c00f906594f4b07fa19a531a460",
+  "patchSize": 10071163,
   "fullUrl": "https://github.com/Ammaruskiy/forest-survival-updates"
  }
 }
