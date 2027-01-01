@@ -1,6 +1,6 @@
 {
  "contentVersion": 25,
- "notes": "تحديث المحتوى ٢٥: كهف قابل للاستكشاف وخامات حديد ونحاس ومعدن.",
+ "notes": "WILDSHROUD 0.10.99: richer realistic colour grade (day Rich Forest, night Cinematic Horror) and static vegetation - tree/plant wind animation cancelled for performance. Delta from 0.10.98 (vc170).",
  "files": [
   {
    "path": "game-config.json",
@@ -233,30 +233,178 @@
   }
  ],
  "apkDelta": {
-  "fromVersionCode": 169,
-  "toVersionCode": 170,
-  "toVersionName": "0.10.98",
-  "fromSha256": "4b62f796a1894d434a1e304d9c66084091b7351bf918484d3d43d960868cb7c0",
-  "toSha256": "3311623e4032dc871d3669bee6463b84025f2211555e555d3b3c44fe6db5a33f",
-  "toSize": 618823633,
-  "patchSize": 10521790,
-  "patchSha256": "f42bfe7d8cd4c44af3c2d16160c859dd5adb91542b54c48241c083821072b1e9",
-  "patchUrl": "",
+  "fromVersionCode": 170,
+  "toVersionCode": 171,
+  "toVersionName": "0.10.99",
+  "fromSha256": "3311623e4032dc871d3669bee6463b84025f2211555e555d3b3c44fe6db5a33f",
+  "toSha256": "43c7b62ecffac95556a99f71d9f5b1f1f48d56c24d9892c17f11027f7055a6de",
+  "toSize": 618881165,
+  "patchSize": 20835629,
+  "patchSha256": "b46f455675cc92efab730f99eaf4f4c50e09c08f32223deec7c87d0d709bb2c0",
+  "patchUrl": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.wsd1",
   "patchParts": [
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part000",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part001",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part002",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part003",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part004",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part005",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part006",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part007",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part008",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part009",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part010",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part011",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part012",
-   "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/wildshroud-v0197-to-v0198.wsd1.b64.part013"
+   {
+    "path": "content/delta/delta-170-171.b64.part000",
+    "sha256": "6e17ed41fd2edae6fa8a09abb8fcc007685f4f954fed64f31366782099dc097e",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part000"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part001",
+    "sha256": "54d36b3900c093640ac3bfce17069fdf48db555d041fb38ee369f0494dfe426d",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part001"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part002",
+    "sha256": "4ca75f13f89820cfd328295132f4a9200100595e03bae535461d99fdc7fdfc45",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part002"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part003",
+    "sha256": "5bde64c1f424a38f3e73d5085568569dd175f0d94e5f59f5ee6e6b48f6d40012",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part003"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part004",
+    "sha256": "e9efe67e7d8286c8b5d3af284c3704e687bd57a2b9ede7bd89df4404c65ee7c0",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part004"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part005",
+    "sha256": "0a80f6e5dcc51b3db1912c200a255fdbce9f9f70377155d8116ea0b7fa507824",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part005"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part006",
+    "sha256": "2f7f0a1190b42b7be24ceb409616ef237ec36d83ae36e5c7bb64dfe57188ac7b",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part006"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part007",
+    "sha256": "8e70dd103599cc1cffe146453a277bcfc3b976d16da0db02ea9e5a96025fbca4",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part007"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part008",
+    "sha256": "f5b43438d65ed2b0ab153cd20ee39812066295ad9608ec4879bad2e53e1e45ed",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part008"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part009",
+    "sha256": "9b72ab3f925a2d1ff60678d3f9a6d4ecddabfc03834e494b348edf7d8685ae93",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part009"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part010",
+    "sha256": "90d25ea82e273e319be7800d78cd9de1a323196a10891cc0a9e80f3aa79cf391",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part010"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part011",
+    "sha256": "e9dee483e6d72a63574b39fa1a22a2aa06f93f4a011884638b4f2f291355414a",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part011"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part012",
+    "sha256": "9181ab6e9a689150e0e42a20762acba6b6a502dc09df2e9e01811275917d4e32",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part012"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part013",
+    "sha256": "d4c911386982060dfaf0835d7ba1ea0c4f20fc6594f4cbf269011667858bf693",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part013"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part014",
+    "sha256": "6ba3ad4ea7ccf6a552d957afc0473e383edaf9ac1fbe600a036996b28025fdb4",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part014"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part015",
+    "sha256": "753ec1ddc2e4656ed7979e8e228ec9458df161dc4e091077b60f332d3b832fca",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part015"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part016",
+    "sha256": "666aa008d493785944c0d18d97e496e7193f482ca97a3aa3da63d3e9ac225312",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part016"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part017",
+    "sha256": "c361e62c33c03666e728d955e2e05707b3a95e3f97d4a234c878d10ffeb80ced",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part017"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part018",
+    "sha256": "369a7e36062d2a39825d203f1aeda4d8d77b58a0bbcedf33b33d550cd7987db4",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part018"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part019",
+    "sha256": "e31e37d9b6fdacba70c260868bd9f27975a8b110d232be35aa666357d71c8e60",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part019"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part020",
+    "sha256": "d2a20d819753befb31e8cd863672800d6c3f14131949f0a3ddf9664c4e6e35e3",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part020"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part021",
+    "sha256": "25c45eede4423c2008a6098a89048f0c3be5c75f3da57b846abc44948b982639",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part021"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part022",
+    "sha256": "c863934ee7e684200965029caec61afb5cdd9380d6bfb8a67455d53226958f14",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part022"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part023",
+    "sha256": "53fdec4d8895711906de899bd0091a53e671eae687e16b0b0261c68bea63eef5",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part023"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part024",
+    "sha256": "e1f68a3cd9533bc9cf323f2e06b0348133fb415cd0782f85f367667031c85c3c",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part024"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part025",
+    "sha256": "dd2e49ac76c0b9e613e1a772ee0d9454795cb2f65e6b151b4e537d82da8cbc29",
+    "size": 1048576,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part025"
+   },
+   {
+    "path": "content/delta/delta-170-171.b64.part026",
+    "sha256": "ef6f397e9670c16006983e347e18e4cdd7962950b0cd3d169d48857801d8a40a",
+    "size": 517864,
+    "url": "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-170-171.b64.part026"
+   }
   ]
  }
 }
