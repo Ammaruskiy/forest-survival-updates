@@ -1,6 +1,6 @@
 {
   "contentVersion": 25,
-  "notes": "WILDSHROUD 0.10.105: bear locomotion pack integrated (Walk/Flee/Attack/HitReact), attack impact timing. Delta from 0.10.104 (vc176).",
+  "notes": "WILDSHROUD 0.10.106: bear locomotion v2 (Walk/Run/Flee/Turn/Death), Attack/HitReact kept. Delta from 0.10.105 (vc177).",
   "files": [
     {
       "path": "game-config.json",
@@ -233,46 +233,38 @@
     }
   ],
   "apkDelta": {
-    "fromVersionCode": 176,
-    "toVersionCode": 177,
-    "toVersionName": "0.10.105",
-    "fromSha256": "843586ac557dbfe9eaa74f0953bcbf6f73f948a289daa9683ad757123961cb9d",
-    "toSha256": "bc8b9e6529a95830a5dd2df11704091713ac8006d1fae1251eddb1ff6ba45478",
-    "toSize": 628468531,
+    "fromVersionCode": 177,
+    "toVersionCode": 178,
+    "toVersionName": "0.10.106",
+    "fromSha256": "bc8b9e6529a95830a5dd2df11704091713ac8006d1fae1251eddb1ff6ba45478",
+    "toSha256": "b4566f3eaeb5c30592a2a3d1c4a0ddb8714ccc437834174c69ff71698166fbd7",
+    "toSize": 628583877,
     "patchUrl": "",
     "patchParts": [
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part000",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part001",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part002",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part003",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part004",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part005",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part006",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part007",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part008",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part009",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part010",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part011",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part012",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part013",
-      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-176-177.b64.part014"
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part000",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part001",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part002",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part003",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part004",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part005",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part006",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part007",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part008",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part009",
+      "https://raw.githubusercontent.com/Ammaruskiy/forest-survival-updates/main/content/delta/delta-177-178.b64.part010"
     ],
     "patchPartSha256": [
-      "857b376bd67150ba73fa30f54f036dd14ca440b90052ca54e35b7b80cca910d2",
-      "3933e399dc5b0316a7beb20f4172a85df0ba18fed596a5d33936867cd8b9fa18",
-      "233458627c1a9fecee0aebb863a4de4b3b2ee34b64b8c9d2f47f332daffaf494",
-      "067427b9176311705ebfc0228734055b4fce892c26855727088fa84cfc5d4096",
-      "8c71bbfb5a98927b61b4194111ae9b3d0cfc1a5ffaf4e3167dd299d2bc3280c4",
-      "eb63afb582e873f0632ad86199bc4608b04baaf97525d7087f88f67f4c339521",
-      "f2877fe8760946ab49ebc7fa7079c309227a60ba658b505f45ad5848b9630f32",
-      "68652ddfcce46f5a657225ee0fd1e5a7d0c67ce4f85324e999f46a93fe4f006a",
-      "3062ebfcc953478450a79238d3a9407df51532532482c914b33c9b41f6835de6",
-      "0441adb72e9208379a690c89026c2b869f1bee4e415156dd116e649800100caa",
-      "ed0354de89f234543c2b475b2cdda294f73f8d8bba60b4bf8977c036d1800a16",
-      "341253e811d6360c9c2612c136193566cb0c231d2a1d610a5377fadf4c57e0a3",
-      "21833cf4caa2255aae86a16774f98305cc9fc51be7772924dae01798755954e6",
-      "ab0823c9ee9c4060ba22eef642528d6f6133c389d909c94844519dd530e4ea7b",
-      "655526d0dddb5477e137f02aaa250d9710759fb413313f75709725d6777d62fb"
+      "c753a7286ec8e85f0f232e31e2e17c7463408246ee7f0f8b19882baa20b17e03",
+      "8bb25ae5a79cc880aa198ae2f7f259b001314e6eddeb2c5b7fa5412a8f3f7355",
+      "70960deb310370c8e36ce45ea0f25b48674ae15abc5999e5e6e1b3f1950d7134",
+      "9bf7f463053590ad5c7dadefd21e0098fe1b179c0e7ad9122e774166f3161ea1",
+      "8b5b1b4f1f95f704a4c81b086ea5fc0de463e67f05508950fd76d8f3133acf92",
+      "865bdc9763e148dafa69de87810cc6b99bfa79ba86e96928de2eb1635afc299a",
+      "09c8de156712f6ad3876e967e506079e4ac61feabaa4afa2fdc6ad05d7e0c501",
+      "37905c2db751fe4c397a6306d6da6a07cdd801fdedfb22c2f2e3c181eab68eec",
+      "855cc3ccd8a1be8893ab52d8bcdb61e715a87ecccfa3cc0469871b18308b9037",
+      "83b48f4564c19349e1c4ae051ab7af792f73289d0ef2a70ccf04169d76678deb",
+      "ffcd70bb88b3dd84e5ff6d9f1951c487eef8d8f5c28e878c4e2107fd0ac66811"
     ],
     "patchPartSizes": [
       1048576,
@@ -285,14 +277,10 @@
       1048576,
       1048576,
       1048576,
-      1048576,
-      1048576,
-      1048576,
-      1048576,
-      930132
+      30952
     ],
-    "patchSha256": "6742d71816f6d0169d572f2087695d0cc78c5769111c817c41dbe22e5c2826b7",
-    "patchSize": 11707646,
+    "patchSha256": "13a49135108bb29165b8679a9d8c87ca067139233255f8c3d0e6614aaded6e19",
+    "patchSize": 7887533,
     "fullUrl": ""
   }
 }
